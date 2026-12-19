@@ -22,6 +22,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Artifact反映待ち
+        run: sleep 15
       - name: 公開
         id: deployment
         uses: actions/deploy-pages@v4
